@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "cowrepro: Tail-Mounted IMU Behaviour Recognition, Collar-to-Tail Transfer and Same-Day Calibration"
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Jiao
+    given-names: Tengyu
+  - family-names: Zhang
+    given-names: Xiangqing
+  - family-names: Zhang
+    given-names: Jianqi
+  - family-names: Zhang
+    given-names: Yalong
+repository-code: "https://github.com/jiaosir-cow/cowrepro"
+url: "https://www.cowmata.com/"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-30"

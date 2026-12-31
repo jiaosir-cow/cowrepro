@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cowrepro"
+version = "0.1.0"
+description = "Tail-mounted IMU behaviour recognition, collar-to-tail transfer and calibration models (COWMATA)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{name = "Tengyu Jiao", email = "jiaosirty@gmail.com"}]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+]
+
+[project.optional-dependencies]
+deep = ["torch>=2.1"]
+rocket = ["aeon>=0.9"]
+
+[project.urls]
+Homepage = "https://www.cowmata.com/"
+Repository = "https://github.com/jiaosir-cow/cowrepro"
+Dataset = "https://github.com/jiaosir-cow/cowtail"
+
+[project.scripts]
+cowrepro = "cowrepro.train:main"
+
+[tool.setuptools.packages.find]
+include = ["cowrepro*"]
